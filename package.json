@@ -16,7 +16,10 @@
     "@angular/ssr": "~22.2.0",
     "@tailwindcss/postcss": "^4.3.5",
     "express": "^4.21.2",
+    "marked": "^18.4.2",
+    "ngx-markdown": "^22.1.1",
     "postcss": "^8.5.35",
+    "prismjs": "^1.30.0",
     "rxjs": "~7.8.0",
     "tailwindcss": "^4.3.5",
     "zone.js": "0.16.2"
