@@ -1,0 +1,11 @@
+<h2 class="text-[1.1rem] font-bold" id="topics-title">Browse topics</h2>
+<ul class="mt-2.5 space-y-[9px]">
+  @for (topic of topics; track topic['path']) {
+    <li>
+      <a class="text-leaf underline" [routerLink]="['/', topic['path']]">
+        {{ topic.title }}</a
+      >
+      <small class="block text-[.8em] text-muted">{{ topic.summary }}</small>
+    </li>
+  }
+</ul>
