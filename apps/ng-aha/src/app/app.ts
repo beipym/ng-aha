@@ -1,12 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
-import { NxWelcome } from './nx-welcome';
+import { Scaffold } from '../scaffold/scaffold';
 
 @Component({
-  imports: [NxWelcome, RouterModule],
+  imports: [Scaffold],
   selector: 'app-root',
-  templateUrl: './app.html',
-  styleUrl: './app.css',
+  template: `<app-scaffold></app-scaffold>`,
 })
 export class App {
   protected title = 'ng-aha';

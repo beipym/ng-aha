@@ -14,10 +14,16 @@
         "outputPath": "dist/apps/ng-aha",
         "browser": "apps/ng-aha/src/main.ts",
         "tsConfig": "apps/ng-aha/tsconfig.app.json",
+        "externalDependencies": ["marked-katex-extension"],
         "assets": [
           {
             "glob": "**/*",
             "input": "apps/ng-aha/public"
+          },
+          {
+            "glob": "**/*.md",
+            "input": "apps/ng-aha/src/scaffold/topics",
+            "output": "content"
           }
         ],
         "styles": ["apps/ng-aha/src/styles.css"]

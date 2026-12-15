@@ -1,0 +1,126 @@
+<main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
+  <section class="pt-7 pb-[30px]">
+    <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
+      <a class="text-leaf underline" href="/">index</a>
+      / Browser Storage
+    </nav>
+    <p
+      class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
+    >
+      Client-Side Data
+    </p>
+    <h1
+      class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
+    >
+      <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]"
+        >Browser</span
+      >
+      Storage
+    </h1>
+    <p class="max-w-[62ch] text-muted">
+      Seven core areas for persisting data on the client—from storage primitives
+      and lifecycle rules to quotas, security, and offline sync.
+    </p>
+  </section>
+
+  <div
+    class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
+  >
+    <aside
+      class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
+    >
+      <h2 class="text-[1.1rem] font-bold">Browse Subjects in this Topic</h2>
+      <ul class="mt-2.5 space-y-[9px]">
+        <li
+          aria-current="page"
+          class="rounded-lg bg-lime-accent px-2 py-1.5 font-[750]"
+        ></li>
+        <li>
+          <a href="#overview" class="text-leaf underline"> Overview </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="['/browser-storage', 'storage-primitives']"
+            class="text-leaf underline"
+          >
+            Storage Primitives &amp; APIs
+          </a>
+        </li>
+        <li>
+          <a href="#scope-lifecycle-persistence" class="text-leaf underline">
+            Scope, Lifecycle &amp; Persistence</a
+          >
+        </li>
+        <li>
+          <a href="#quotas-eviction-partitioning" class="text-leaf underline">
+            Quotas, Eviction &amp; Partitioning</a
+          >
+        </li>
+        <li>
+          <a
+            href="#performance-cross-tab-coordination"
+            class="text-leaf underline"
+          >
+            Performance &amp; Cross-Tab Coordination</a
+          >
+        </li>
+        <li>
+          <a href="#security-privacy" class="text-leaf underline">
+            Security &amp; Privacy</a
+          >
+        </li>
+        <li>
+          <a href="#offline-patterns-data-sync" class="text-leaf underline"
+            >Offline Patterns &amp; Data Sync</a
+          >
+        </li>
+        <li>
+          <a href="#debugging-tooling-telemetry" class="text-leaf underline"
+            >Debugging, Tooling &amp; Telemetry</a
+          >
+        </li>
+      </ul>
+    </aside>
+    <div class="flex flex-col gap-[26px]">
+      <article-component
+        title="Topic overview"
+        src="content/browser-storage/browser-storage-overview.md"
+      ></article-component>
+
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-local-storage.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-session-storage.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-cookies.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-indexed-db.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-opfs.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-local-dbs.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-qouta.md" -->
+      <!-- ></article-component> -->
+    </div>
+  </div>
+</main>

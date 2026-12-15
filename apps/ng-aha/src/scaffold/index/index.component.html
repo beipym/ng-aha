@@ -1,0 +1,38 @@
+<section class="pt-[clamp(36px,7vw,76px)] pb-9">
+  <p
+    class="font-mono text-xs/normal font-bold tracking-[.12em] uppercase text-leaf"
+  >
+    An interactive Angular field guide
+  </p>
+  <h1
+    class="my-[.2em] max-w-[18ch] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
+  >
+    Little Angular demos for big
+    <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]"
+      >“oh, right”</span
+    >
+    moments.
+  </h1>
+  <p class="text-muted">
+    Look up a concept. Try it in the browser. Peek at the code.
+  </p>
+</section>
+
+<div
+  class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
+>
+  <aside
+    class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px]"
+    id="topics"
+    aria-labelledby="topics-title"
+  >
+    <app-topics-browser></app-topics-browser>
+  </aside>
+
+  <article
+    class="min-w-0 rounded-[20px] border border-line bg-card p-[clamp(16px,4vw,32px)] shadow-[0_8px_25px_#17232108]"
+    id="interpolation"
+  >
+    <app-topic-preview></app-topic-preview>
+  </article>
+</div>
