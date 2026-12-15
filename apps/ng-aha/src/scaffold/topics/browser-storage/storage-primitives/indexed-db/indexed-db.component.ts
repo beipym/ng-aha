@@ -3,7 +3,7 @@ import { ArticleComponent } from '../../article.component';
 import { RouterModule } from '@angular/router';
 
 @Component({
-  selector: 'app-primitives-local-storage',
+  selector: 'app-primitives-indexed-db',
   imports: [ArticleComponent, RouterModule],
   templateUrl: './indexed-db.component.html',
 })

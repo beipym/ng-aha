@@ -3,7 +3,7 @@ import { ArticleComponent } from '../../article.component';
 import { RouterModule } from '@angular/router';
 
 @Component({
-  selector: 'app-primitives-local-storage',
+  selector: 'app-primitives-cookies',
   imports: [ArticleComponent, RouterModule],
   templateUrl: './cookies.component.html',
 })
