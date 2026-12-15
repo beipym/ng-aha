@@ -1,6 +1,6 @@
 import { TopicRoute } from '../../scaffold.routes';
 import { BrowserStorageComponent } from './browser-storage.component';
-import { QoutasEvictionPartitionComponent } from './qouta-eviction-partition/qoutas-evistion-partition.component';
+import { QoutasEvictionPartitionComponent } from './qouta-eviction-partition/qoutas-eviction-partition.component';
 import { ScopeLifecycleComponent } from './scope-lifecycle/scope-lifecycle.component';
 import { StoragePrimitivesComponent } from './storage-primitives/storage-primitives.component';
 
