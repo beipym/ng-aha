@@ -67,6 +67,15 @@
           </a>
         </li>
         <li>
+          <a
+            [routerLink]="[]"
+            fragment="cache-storage"
+            class="text-leaf underline"
+          >
+            Cache Storage
+          </a>
+        </li>
+        <li>
           <a [routerLink]="[]" fragment="opfs" class="text-leaf underline">
             OPFS
           </a>
@@ -118,6 +127,14 @@
         exploreLink="indexed-db"
         exploreLinkTitle="indexedDb"
         src="content/browser-storage/storage-primitives/storage-primitives-indexed-db.md"
+      ></article-component>
+
+      <article-component
+        id="cache-storage"
+        title="Storage Primitives & apis"
+        exploreLink="cache-storage"
+        exploreLinkTitle="cacheStorage"
+        src="content/browser-storage/storage-primitives/storage-primitives-cache-storage.md"
       ></article-component>
 
       <article-component
