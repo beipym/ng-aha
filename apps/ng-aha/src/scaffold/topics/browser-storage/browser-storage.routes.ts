@@ -8,7 +8,10 @@ export const browserStorageRoutes: TopicRoute[] = [
   { path: '', pathMatch: 'full', component: BrowserStorageComponent },
   {
     path: 'storage-primitives',
-    component: StoragePrimitivesComponent,
+    loadChildren: () =>
+      import('./storage-primitives/storage-primitives.routes').then(
+        (m) => m.storagePrimitivesRoutes,
+      ),
   },
   {
     path: 'scope-lifecycle',
