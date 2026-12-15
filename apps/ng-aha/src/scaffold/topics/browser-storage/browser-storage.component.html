@@ -1,81 +1,81 @@
 <main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
   <section class="pt-7 pb-[30px]">
     <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
-      <a class="text-leaf underline" href="ng-aha-field-guide-tailwind.html"
+      <a class="text-leaf underline" href="browser-storage-guide.html"
         >Field guide</a
       >
-      / Design principles
+      / Web Platform
     </nav>
     <p
       class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
     >
-      Design principles · Angular
+      Web Platform · Client-Side Data
     </p>
     <h1
       class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
     >
       <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]"
-        >SOLID</span
+        >Browser</span
       >
-      in Angular
+      Storage
     </h1>
     <p class="max-w-[62ch] text-muted">
-      Five principles for code that’s easier to change. Start by seeing what
-      happens when a display rule and an export rule live in the same place.
+      Seven core areas for persisting data on the client—from storage primitives
+      and lifecycle rules to quotas, security, and offline sync.
     </p>
   </section>
+
   <div
     class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
   >
     <aside
       class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
     >
-      <h2 class="text-[1.1rem] font-bold">Browse topics</h2>
+      <h2 class="text-[1.1rem] font-bold">Browse Subjects in this Topic</h2>
       <ul class="mt-2.5 space-y-[9px]">
-        <li>
-          <a
-            class="text-leaf underline"
-            href="ng-aha-field-guide-tailwind.html#interpolation"
-            >Templates</a
-          ><small class="block text-[.8em] text-muted"
-            >Text interpolation</small
-          >
-        </li>
         <li
           aria-current="page"
           class="rounded-lg bg-lime-accent px-2 py-1.5 font-[750]"
-        >
-          SOLID principles
+        ></li>
+        <li>
+          <a href="#scope-lifecycle-persistence" class="text-leaf underline">
+            Storage Primitives &amp; APIs
+          </a>
+        </li>
+        <li>
+          <a href="#scope-lifecycle-persistence" class="text-leaf underline">
+            Scope, Lifecycle &amp; Persistence</a
+          >
+        </li>
+        <li>
+          <a href="#quotas-eviction-partitioning" class="text-leaf underline">
+            Quotas, Eviction &amp; Partitioning</a
+          >
+        </li>
+        <li>
+          <a
+            href="#performance-cross-tab-coordination"
+            class="text-leaf underline"
+          >
+            Performance &amp; Cross-Tab Coordination</a
+          >
+        </li>
+        <li>
+          <a href="#security-privacy" class="text-leaf underline">
+            Security &amp; Privacy</a
+          >
+        </li>
+        <li>
+          <a href="#offline-patterns-data-sync" class="text-leaf underline"
+            >Offline Patterns &amp; Data Sync</a
+          >
+        </li>
+        <li>
+          <a href="#debugging-tooling-telemetry" class="text-leaf underline"
+            >Debugging, Tooling &amp; Telemetry</a
+          >
         </li>
       </ul>
-      <nav
-        aria-label="On this page"
-        class="mt-4 hidden border-t border-line pt-3 text-[.88rem] min-[701px]:block"
-      >
-        <p
-          class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
-        >
-          On this page
-        </p>
-        <ul class="mt-2.5 space-y-[9px]">
-          <li>
-            <a class="text-leaf underline" href="#overview"
-              >The five principles</a
-            >
-          </li>
-          <li>
-            <a class="text-leaf underline" href="#single"
-              >Single Responsibility</a
-            >
-          </li>
-          <li>
-            <a class="text-leaf underline" href="#demo">Try the refactor</a>
-          </li>
-          <li>
-            <a class="text-leaf underline" href="#source">Peek at the code</a>
-          </li>
-        </ul>
-      </nav>
     </aside>
     <article
       class="min-w-0 rounded-[20px] border border-line bg-card p-[clamp(16px,4vw,32px)] shadow-[0_8px_25px_#17232108]"
@@ -85,143 +85,12 @@
       >
         Topic overview
       </p>
-      <h2
-        class="mt-[.15em] mb-[.3em] text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] font-bold tracking-[-.04em]"
-        id="overview"
-      >
-        The five principles
-      </h2>
-      <p class="text-muted">
-        Jump to a principle. The first one has a live example.
-      </p>
-      <nav
-        aria-label="SOLID principles"
-        class="mt-[18px] mb-[30px] grid grid-cols-[repeat(auto-fit,minmax(105px,1fr))] gap-2"
-        id="solid-overview"
-      >
-        <a href="#single"><b>S</b>Single Responsibility</a
-        ><a href="#open"><b>O</b>Open/Closed</a
-        ><a href="#liskov"><b>L</b>Liskov Substitution</a
-        ><a href="#interface"><b>I</b>Interface Segregation</a
-        ><a href="#dependency"><b>D</b>Dependency Inversion</a>
-      </nav>
-      <section class="scroll-mt-5 border-t border-line pt-[23px]" id="single">
-        <p
-          class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
-        >
-          01 / Single Responsibility
-        </p>
-        <h2
-          class="mt-[.15em] mb-[.3em] text-[clamp(1.6rem,4vw,2.5rem)] leading-[1.15] font-bold tracking-[-.04em]"
-        >
-          Who owns the CSV?
-        </h2>
-        <p class="text-muted">
-          An orders component displays a list and offers a CSV download. The
-          export now needs a new column. Which part of the app owns that change?
-        </p>
-        <div
-          class="my-5 rounded-[14px] bg-stage bg-[radial-gradient(#38534c_1px,transparent_1px)] bg-size-[13px_13px] p-[clamp(14px,3vw,24px)] text-stage-text [&amp;_:focus-visible]:outline-lime-accent"
-          id="demo"
-        >
-          <h3
-            class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-lime-accent"
-          >
-            Live demo · Change impact
-          </h3>
-          <fieldset class="my-3.5 flex flex-wrap gap-2">
-            <legend class="mb-1.5 text-[.86rem]">Choose a design</legend>
-            <label
-              class="cursor-pointer rounded-[7px] border border-[#678177] bg-[#1f332d] px-[9px] py-[5px] has-checked:border-lime-accent"
-              ><input
-                checked=""
-                class="accent-lime-accent"
-                name="design"
-                type="radio"
-                value="together"
-              />
-              One component</label
-            ><label
-              class="cursor-pointer rounded-[7px] border border-[#678177] bg-[#1f332d] px-[9px] py-[5px] has-checked:border-lime-accent"
-              ><input
-                class="accent-lime-accent"
-                name="design"
-                type="radio"
-                value="split"
-              />
-              Component + CSV formatter</label
-            >
-          </fieldset>
-          <button
-            class="cursor-pointer rounded-lg bg-lime-accent px-[13px] py-2.5 text-[.94rem] font-bold text-ink"
-            id="change"
-            type="button"
-          >
-            Apply CSV column change</button
-          ><output
-            aria-live="polite"
-            class="mt-3 block min-h-11 w-full rounded-lg border border-[#678177] bg-[#1f332d] p-[9px] wrap-anywhere whitespace-pre-wrap"
-            id="impact"
-            >Apply the change to see which code you’d edit.</output
-          >
-        </div>
-        <p class="rounded-[10px] bg-[#edf5db] p-3">
-          <strong>Aha!</strong> The component can still trigger the download. It
-          just doesn’t need to know how to build the CSV. Display rules and
-          export rules can now change independently.
-        </p>
-        <details class="mt-[18px] border-t border-line pt-4" id="source">
-          <summary class="cursor-pointer font-bold text-leaf">
-            Peek at the Angular code
-          </summary>
-          <p class="text-muted">
-            Illustrative Angular component methods and a pure TypeScript
-            formatter. The browser demo simulates which file changes; it doesn’t
-            generate a download.
-          </p>
-        </details>
-      </section>
-      <section aria-labelledby="more-title" class="mt-6">
-        <h3 class="text-[1.05rem] font-bold" id="more-title">
-          The other four, at a glance
-        </h3>
-        <details class="mt-2.5 border-t border-line pt-2.5" id="open">
-          <summary class="cursor-pointer font-bold text-leaf">
-            O · Open/Closed
-          </summary>
-          <p>
-            Add a new export format by plugging in a formatter rather than
-            rewriting the export flow.
-          </p>
-        </details>
-        <details class="mt-2.5 border-t border-line pt-2.5" id="liskov">
-          <summary class="cursor-pointer font-bold text-leaf">
-            L · Liskov Substitution
-          </summary>
-          <p>
-            Any formatter used in the export flow should honor the same input
-            and output contract.
-          </p>
-        </details>
-        <details class="mt-2.5 border-t border-line pt-2.5" id="interface">
-          <summary class="cursor-pointer font-bold text-leaf">
-            I · Interface Segregation
-          </summary>
-          <p>
-            A CSV exporter shouldn’t have to implement preview or print methods
-            it never uses.
-          </p>
-        </details>
-        <details class="mt-2.5 border-t border-line pt-2.5" id="dependency">
-          <summary class="cursor-pointer font-bold text-leaf">
-            D · Dependency Inversion
-          </summary>
-          <p>
-            If formatters need to be interchangeable, let the export flow depend
-            on a formatter contract rather than a specific implementation.
-          </p>
-        </details>
-      </section>
+
+      <div class="prose mt-6 border-t border-line pt-6">
+        <markdown
+          [src]="'content/browser-storage/browser-storage-overview.md'"
+        ></markdown>
+      </div>
     </article>
   </div>
 </main>
