@@ -1,6 +1,5 @@
 import { Route } from '@angular/router';
 import { IndexComponent } from './index/index.component';
-import { BrowserStorageComponent } from './topics/browser-storage/browser-storage.component';
 
 interface TopicsRouteData {
   title: string;
