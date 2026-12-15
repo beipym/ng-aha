@@ -23,7 +23,7 @@ import { MarkdownComponent } from 'ngx-markdown';
       @if (exploreLink(); as link) {
         <div class="flex flex-row border-t">
           <a
-            [routerLink]="'local-storage'"
+            [routerLink]="exploreLink()"
             class="group mt-4 inline-flex items-center gap-2 rounded-lg
            bg-amber-100 px-3.5 py-2 text-sm font-semibold text-amber-950
            transition-colors hover:bg-amber-200
@@ -32,7 +32,7 @@ import { MarkdownComponent } from 'ngx-markdown';
            cursor-pointer
           "
           >
-            Explore localStorage
+            Explore {{ exploreLinkTitle() }}
             <svg
               class="size-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5"
               viewBox="0 0 24 24"
@@ -55,4 +55,5 @@ export class ArticleComponent {
   readonly src = input.required<string>();
   readonly title = input.required<string>();
   readonly exploreLink = input<string>();
+  readonly exploreLinkTitle = input<string>();
 }
