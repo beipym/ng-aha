@@ -17,13 +17,12 @@
       class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
     >
       <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]"
-        >Browser</span
+        >Storage</span
       >
-      Storage
+      Primitives
     </h1>
     <p class="max-w-[62ch] text-muted">
-      Seven core areas for persisting data on the client—from storage primitives
-      and lifecycle rules to quotas, security, and offline sync.
+      Primitive building blocks of client side storage
     </p>
   </section>
 
@@ -33,49 +32,100 @@
     <aside
       class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
     >
-      <h2 class="text-[1.1rem] font-bold">Browse Subjects in this Topic</h2>
+      <h2 class="text-[1.1rem] font-bold">Browse Concepts in this Subject</h2>
       <ul class="mt-2.5 space-y-[9px]">
-        <li
-          aria-current="page"
-          class="rounded-lg bg-lime-accent px-2 py-1.5 font-[750]"
-        ></li>
         <li>
-          <a href="#overview" class="text-leaf underline"> Overview </a>
+          <a
+            [routerLink]="[]"
+            fragment="local-storage"
+            class="text-leaf underline"
+          >
+            Local Storage
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="session-storage"
+            class="text-leaf underline"
+          >
+            Session Storage
+          </a>
+        </li>
+        <li>
+          <a [routerLink]="[]" fragment="cookies" class="text-leaf underline">
+            Cookies
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="indexed-db"
+            class="text-leaf underline"
+          >
+            Indexed DB
+          </a>
+        </li>
+        <li>
+          <a [routerLink]="[]" fragment="opfs" class="text-leaf underline">
+            OPFS
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="client-side-db"
+            class="text-leaf underline"
+          >
+            Client Side DB
+          </a>
+        </li>
+        <li>
+          <a [routerLink]="[]" fragment="qouta" class="text-leaf underline">
+            Quotas, Eviction & Persistence
+          </a>
         </li>
       </ul>
     </aside>
     <div class="flex flex-col gap-[26px]">
       <article-component
+        id="local-storage"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-local-storage.md"
       ></article-component>
 
       <article-component
+        id="session-storage"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-session-storage.md"
       ></article-component>
 
       <article-component
+        id="cookies"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-cookies.md"
       ></article-component>
 
       <article-component
+        id="indexed-db"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-indexed-db.md"
       ></article-component>
 
       <article-component
+        id="opfs"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-opfs.md"
       ></article-component>
 
       <article-component
+        id="client-side-db"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-local-dbs.md"
+        src="content/browser-storage/storage-primitives-client-side-dbs.md"
       ></article-component>
 
       <article-component
+        id="qouta"
         title="Storage Primitives & apis"
         src="content/browser-storage/storage-primitives-qouta.md"
       ></article-component>
