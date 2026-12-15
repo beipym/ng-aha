@@ -1,15 +1,13 @@
 <main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
   <section class="pt-7 pb-[30px]">
     <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
-      <a class="text-leaf underline" href="browser-storage-guide.html"
-        >Field guide</a
-      >
-      / Web Platform
+      <a class="text-leaf underline" href="/">index</a>
+      / Browser Storage
     </nav>
     <p
       class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
     >
-      Web Platform · Client-Side Data
+      Client-Side Data
     </p>
     <h1
       class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
@@ -41,7 +39,10 @@
           <a href="#overview" class="text-leaf underline"> Overview </a>
         </li>
         <li>
-          <a href="#scope-lifecycle-persistence" class="text-leaf underline">
+          <a
+            [routerLink]="['/browser-storage', 'storage-primitives']"
+            class="text-leaf underline"
+          >
             Storage Primitives &amp; APIs
           </a>
         </li>
@@ -80,20 +81,46 @@
         </li>
       </ul>
     </aside>
-    <article
-      class="min-w-0 rounded-[20px] border border-line bg-card p-[clamp(16px,4vw,32px)] shadow-[0_8px_25px_#17232108]"
-    >
-      <p
-        class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
-      >
-        Topic overview
-      </p>
+    <div class="flex flex-col gap-[26px]">
+      <article-component
+        title="Topic overview"
+        src="content/browser-storage/browser-storage-overview.md"
+      ></article-component>
 
-      <div class="prose mt-6 border-t border-line pt-6">
-        <markdown
-          [src]="'content/browser-storage/browser-storage-overview.md'"
-        ></markdown>
-      </div>
-    </article>
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-local-storage.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-session-storage.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-cookies.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-indexed-db.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-opfs.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-local-dbs.md" -->
+      <!-- ></article-component> -->
+      <!---->
+      <!-- <article-component -->
+      <!--   title="Storage Primitives & apis" -->
+      <!--   src="content/browser-storage/storage-primitives-qouta.md" -->
+      <!-- ></article-component> -->
+    </div>
   </div>
 </main>

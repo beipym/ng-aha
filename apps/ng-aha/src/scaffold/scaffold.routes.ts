@@ -7,7 +7,7 @@ interface TopicsRouteData {
   summary: string;
 }
 
-type TopicRoute = Route & {
+export type TopicRoute = Route & {
   path: string;
   data?: TopicsRouteData;
 };
@@ -17,6 +17,9 @@ export const scaffoldRoutes: TopicRoute[] = [
   {
     path: 'browser-storage',
     data: { title: ' Browser Storage ', summary: '' },
-    component: BrowserStorageComponent,
+    loadChildren: () =>
+      import('./topics/browser-storage/browser-storage.routes').then(
+        (m) => m.browserStorageRoutes,
+      ),
   },
 ];

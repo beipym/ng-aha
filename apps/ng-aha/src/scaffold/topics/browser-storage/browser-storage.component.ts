@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
-import { MarkdownComponent } from 'ngx-markdown';
+import { ArticleComponent } from './article.component';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-browser-storage',
-  imports: [MarkdownComponent],
+  imports: [ArticleComponent, RouterModule],
   templateUrl: './browser-storage.component.html',
 })
 export class BrowserStorageComponent { }
