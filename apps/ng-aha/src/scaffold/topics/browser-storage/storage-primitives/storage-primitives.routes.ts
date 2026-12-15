@@ -1,4 +1,5 @@
 import { TopicRoute } from '../../../scaffold.routes';
+import { ClientSideDbsComponent } from './client-side-dbs/client-side-dbs.component';
 import { CookiesComponent } from './cookies/cookies.component';
 import { IndexedDBComponent } from './indexed-db/indexed-db.component';
 import { LocalStorageComponent } from './local-storage/local-storage.component';
@@ -13,4 +14,5 @@ export const storagePrimitivesRoutes: TopicRoute[] = [
   { path: 'cookies', component: CookiesComponent },
   { path: 'indexed-db', component: IndexedDBComponent },
   { path: 'opfs', component: OpfsComponent },
+  { path: 'client-side-dbs', component: ClientSideDbsComponent },
 ];
