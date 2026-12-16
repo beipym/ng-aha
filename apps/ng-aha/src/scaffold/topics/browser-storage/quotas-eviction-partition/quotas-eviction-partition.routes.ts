@@ -9,7 +9,23 @@ export const quotasEvictionPartitionRoutes: Route[] = [
     component: QuotasEvictionPartitionReaderComponent,
     data: {
       src: 'content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-reader/storage-quotas.md',
-      title: 'Storage quotas',
+      title: 'Storage Quotas',
+    },
+  },
+  {
+    path: 'eviction-policies',
+    component: QuotasEvictionPartitionReaderComponent,
+    data: {
+      src: 'content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-reader/eviction-policies.md',
+      title: 'Eviction Policies',
+    },
+  },
+  {
+    path: 'storage-partitioning',
+    component: QuotasEvictionPartitionReaderComponent,
+    data: {
+      src: 'content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-reader/storage-partitioning.md',
+      title: 'Storage Partitioning',
     },
   },
 ];

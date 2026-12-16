@@ -26,9 +26,10 @@
       Primitive building blocks of client side storage
     </p>
   </section>
-
   <div class="flex w-full">
-    {{ src() }}
-    <article-component title="{{ title() }}" src="src()"></article-component>
+    <article-component
+      title="{{ title() }}"
+      src="{{ src() }}"
+    ></article-component>
   </div>
 </main>
