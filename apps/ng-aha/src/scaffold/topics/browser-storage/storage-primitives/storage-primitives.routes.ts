@@ -5,7 +5,7 @@ import { CookiesComponent } from './cookies/cookies.component';
 import { IndexedDBComponent } from './indexed-db/indexed-db.component';
 import { LocalStorageComponent } from './local-storage/local-storage.component';
 import { OpfsComponent } from './opfs/opfs.component';
-import { QoutaComponent } from './qouta/qouta.component';
+import { QuotaComponent } from './quota/quota.component';
 import { SessionStorageComponent } from './session-storage/session-storage.component';
 import { StoragePrimitivesComponent } from './storage-primitives.component';
 
@@ -18,5 +18,5 @@ export const storagePrimitivesRoutes: TopicRoute[] = [
   { path: 'cache-storage', component: CacheStorageComponent },
   { path: 'opfs', component: OpfsComponent },
   { path: 'client-side-dbs', component: ClientSideDbsComponent },
-  { path: 'qouta', component: QoutaComponent },
+  { path: 'quota', component: QuotaComponent },
 ];

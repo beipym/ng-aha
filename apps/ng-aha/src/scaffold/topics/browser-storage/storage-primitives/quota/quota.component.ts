@@ -3,8 +3,8 @@ import { ArticleComponent } from '../../article.component';
 import { RouterModule } from '@angular/router';
 
 @Component({
-  selector: 'app-primitives-qouta',
+  selector: 'app-primitives-quota',
   imports: [ArticleComponent, RouterModule],
-  templateUrl: './qouta.component.html',
+  templateUrl: './quota.component.html',
 })
-export class QoutaComponent { }
+export class QuotaComponent { }

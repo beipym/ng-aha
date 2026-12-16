@@ -1,6 +1,5 @@
 import { TopicRoute } from '../../scaffold.routes';
 import { BrowserStorageComponent } from './browser-storage.component';
-import { QoutasEvictionPartitionComponent } from './qouta-eviction-partition/qoutas-eviction-partition.component';
 
 export const browserStorageRoutes: TopicRoute[] = [
   { path: '', pathMatch: 'full', component: BrowserStorageComponent },
@@ -19,7 +18,10 @@ export const browserStorageRoutes: TopicRoute[] = [
       ),
   },
   {
-    path: 'qoutas-eviction-partition',
-    component: QoutasEvictionPartitionComponent,
+    path: 'quotas-eviction-partition',
+    loadChildren: () =>
+      import('./quotas-eviction-partition/quotas-eviction-partition.routes').then(
+        (m) => m.quotasEvictionPartitionRoutes,
+      ),
   },
 ];

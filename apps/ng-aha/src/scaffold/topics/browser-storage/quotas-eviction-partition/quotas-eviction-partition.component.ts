@@ -5,6 +5,6 @@ import { RouterModule } from '@angular/router';
 @Component({
   selector: 'app-scope-lifecycle',
   imports: [ArticleComponent, RouterModule],
-  templateUrl: './qoutas-eviction-partition.component.html',
+  templateUrl: './quotas-eviction-partition.component.html',
 })
-export class QoutasEvictionPartitionComponent { }
+export class QuotasEvictionPartitionComponent { }
