@@ -19,6 +19,27 @@ export const securityPrivacyRoutes: Route[] = [
           title: 'Token Storage Trade-offs',
           topic: 'Security & Privacy',
         },
+        {
+          docAddress:
+            'content/browser-storage/security-privacy/xss-csrf-overview.md',
+          slug: 'xss-csrf',
+          title: 'XSS & CSRF as They Relate to Storage',
+          topic: 'Security & Privacy',
+        },
+        {
+          docAddress:
+            'content/browser-storage/security-privacy/bff-overview.md',
+          slug: 'bff',
+          title: 'Backend-for-Frontend (BFF) Pattern ',
+          topic: 'Security & Privacy',
+        },
+        {
+          docAddress:
+            'content/browser-storage/security-privacy/cryptokey-overview.md',
+          slug: 'cryptokey',
+          title: 'CryptoKey in IndexedDB',
+          topic: 'Security & Privacy',
+        },
       ] satisfies TopicSubjects[],
     },
   },
@@ -27,6 +48,31 @@ export const securityPrivacyRoutes: Route[] = [
     component: GenericReaderComponent,
     data: {
       src: 'content/browser-storage/security-privacy/token-storage-tradeoffs.md',
+      title: 'Security & Privacy',
+    },
+  },
+  {
+    path: 'xss-csrf',
+    component: GenericReaderComponent,
+    data: {
+      src: 'content/browser-storage/security-privacy/xss-csrf.md',
+      topic: 'Security & Privacy',
+    },
+  },
+  {
+    path: 'bff',
+    component: GenericReaderComponent,
+    data: {
+      src: 'content/browser-storage/security-privacy/bff.md',
+      title: 'Security & Privacy',
+    },
+  },
+
+  {
+    path: 'cryptokey',
+    component: GenericReaderComponent,
+    data: {
+      src: 'content/browser-storage/security-privacy/cryptokey.md',
       title: 'Security & Privacy',
     },
   },
