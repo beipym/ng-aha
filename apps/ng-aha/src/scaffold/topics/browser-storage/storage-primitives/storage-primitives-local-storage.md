@@ -1,4 +1,4 @@
-## `localStorage` [Core]
+## Local Storage
 
 `localStorage` provides a synchronous, origin-scoped key-value store persisted across browser sessions.
 

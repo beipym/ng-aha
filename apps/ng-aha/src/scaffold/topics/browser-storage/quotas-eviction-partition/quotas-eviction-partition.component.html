@@ -1,0 +1,93 @@
+<main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
+  <section class="pt-7 pb-[30px]">
+    <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
+      <a class="text-leaf underline" href="/">index</a>
+      /
+      <a class="text-leaf underline" [routerLink]="'/browser-storage'"
+        >Browser Storage</a
+      >
+      / Quotas, Eviction & Partitioning
+    </nav>
+    <p
+      class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
+    >
+      Client-Side Data
+    </p>
+    <h1
+      class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
+    >
+      <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]">
+        Quotas, Eviction
+      </span>
+      and Partitioning
+    </h1>
+    <p class="max-w-[62ch] text-muted">
+      A deep-dive reference covering how browsers allocate storage budgets,
+      decide what to delete under disk pressure, and isolate third-party
+      contexts via storage partitioning.
+    </p>
+  </section>
+
+  <div
+    class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
+  >
+    <aside
+      class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
+    >
+      <h2 class="text-[1.1rem] font-bold">Browse Concepts in this Subject</h2>
+      <ul class="mt-2.5 space-y-[9px]">
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="storage-quotas"
+            class="text-leaf underline"
+          >
+            Storage Quotas & `navigator.storage.estimate()` [Core] Origin vs
+            Site Scoping
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="eviction-policies"
+            class="text-leaf underline"
+          >
+            Eviction Policies (Best-Effort vs Persistent Storage)
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="storage-partitioning"
+            class="text-leaf underline"
+          >
+            Storage Partitioning (3rd-Party Context Isolation)
+          </a>
+        </li>
+      </ul>
+    </aside>
+    <div class="flex flex-col gap-[26px]">
+      <article-component
+        id="storage-quotas"
+        title="Quotas, Eviction & Partitioning"
+        exploreLink="storage-quotas"
+        exploreLinkTitle="Storage quotas"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-storage-quotas.md"
+      ></article-component>
+      <article-component
+        id="storage-quotas"
+        title="Quotas, Eviction & Partitioning"
+        exploreLink="eviction-policies"
+        exploreLinkTitle="Eviction Policies"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-eviction-policies.md"
+      ></article-component>
+      <article-component
+        id="storage-quotas"
+        title="Quotas, Eviction & Partitioning"
+        exploreLink="storage-partitioning"
+        exploreLinkTitle="Storage Partitioning"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-storage-partitioning.md"
+      ></article-component>
+    </div>
+  </div>
+</main>

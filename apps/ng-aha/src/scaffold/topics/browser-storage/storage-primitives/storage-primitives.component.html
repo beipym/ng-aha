@@ -67,6 +67,15 @@
           </a>
         </li>
         <li>
+          <a
+            [routerLink]="[]"
+            fragment="cache-storage"
+            class="text-leaf underline"
+          >
+            Cache Storage
+          </a>
+        </li>
+        <li>
           <a [routerLink]="[]" fragment="opfs" class="text-leaf underline">
             OPFS
           </a>
@@ -81,7 +90,7 @@
           </a>
         </li>
         <li>
-          <a [routerLink]="[]" fragment="qouta" class="text-leaf underline">
+          <a [routerLink]="[]" fragment="quota" class="text-leaf underline">
             Quotas, Eviction & Persistence
           </a>
         </li>
@@ -91,43 +100,65 @@
       <article-component
         id="local-storage"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-local-storage.md"
+        exploreLink="local-storage"
+        exploreLinkTitle="localStorage"
+        src="content/browser-storage/storage-primitives/storage-primitives-local-storage.md"
       ></article-component>
 
       <article-component
         id="session-storage"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-session-storage.md"
+        exploreLink="session-storage"
+        exploreLinkTitle="sessionStorage"
+        src="content/browser-storage/storage-primitives/storage-primitives-session-storage.md"
       ></article-component>
 
       <article-component
         id="cookies"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-cookies.md"
+        exploreLink="cookies"
+        exploreLinkTitle="cookies"
+        src="content/browser-storage/storage-primitives/storage-primitives-cookies.md"
       ></article-component>
 
       <article-component
         id="indexed-db"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-indexed-db.md"
+        exploreLink="indexed-db"
+        exploreLinkTitle="indexedDb"
+        src="content/browser-storage/storage-primitives/storage-primitives-indexed-db.md"
+      ></article-component>
+
+      <article-component
+        id="cache-storage"
+        title="Storage Primitives & apis"
+        exploreLink="cache-storage"
+        exploreLinkTitle="cacheStorage"
+        src="content/browser-storage/storage-primitives/storage-primitives-cache-storage.md"
       ></article-component>
 
       <article-component
         id="opfs"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-opfs.md"
+        exploreLink="opfs"
+        exploreLinkTitle="OPFS"
+        src="content/browser-storage/storage-primitives/storage-primitives-opfs.md"
       ></article-component>
 
       <article-component
         id="client-side-db"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-client-side-dbs.md"
+        exploreLink="client-side-dbs"
+        exploreLinkTitle="Client Side Databases"
+        src="content/browser-storage/storage-primitives/storage-primitives-client-side-dbs.md"
       ></article-component>
 
       <article-component
-        id="qouta"
+        id="quota"
         title="Storage Primitives & apis"
-        src="content/browser-storage/storage-primitives-qouta.md"
+        exploreLink="quota"
+        exploreLinkTitle="Quotas, Eviction & Persistence (StorageManager)"
+        src="content/browser-storage/storage-primitives/storage-primitives-quota.md"
       ></article-component>
     </div>
   </div>

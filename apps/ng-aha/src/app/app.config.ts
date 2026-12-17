@@ -4,6 +4,7 @@ import {
 } from '@angular/core';
 import {
   provideRouter,
+  withComponentInputBinding,
   withHashLocation,
   withInMemoryScrolling,
 } from '@angular/router';
@@ -18,6 +19,7 @@ export const appConfig: ApplicationConfig = {
       appRoutes,
       withHashLocation(),
       withInMemoryScrolling({ anchorScrolling: 'enabled' }),
+      withComponentInputBinding(),
     ),
     provideHttpClient(),
     provideMarkdown({ loader: HttpClient }),

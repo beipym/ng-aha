@@ -1,0 +1,36 @@
+<main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
+  <section class="pt-7 pb-[30px]">
+    <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
+      <a class="text-leaf underline" href="/">index</a>
+      /
+      <a class="text-leaf underline" [routerLink]="'/browser-storage'"
+        >Browser Storage</a
+      >
+      /
+      <a
+        class="text-leaf underline"
+        [routerLink]="'/browser-storage/scope-lifecycle'"
+        >Scope, Lifecycle &amp; Persistence</a
+      >
+      / Persistence & Expiration
+    </nav>
+    <h1
+      class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
+    >
+      <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]">
+        Persistence</span
+      >
+      & Expiration Storage
+    </h1>
+    <p class="max-w-[62ch] text-muted">
+      Primitive building blocks of client side storage
+    </p>
+  </section>
+
+  <div class="flex w-full">
+    <article-component
+      title="Persistence & Expiration"
+      src="content/browser-storage/scope-lifecycle/persistence-expiration/persistence-expiration.md"
+    ></article-component>
+  </div>
+</main>
