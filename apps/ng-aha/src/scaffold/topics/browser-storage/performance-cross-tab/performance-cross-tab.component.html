@@ -1,0 +1,92 @@
+<main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
+  <section class="pt-7 pb-[30px]">
+    <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
+      <a class="text-leaf underline" href="/">index</a>
+      /
+      <a class="text-leaf underline" [routerLink]="'/browser-storage'"
+        >Browser Storage</a
+      >
+      / Performance & Cross-Tab Coordination
+    </nav>
+    <p
+      class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
+    >
+      Client-Side Data
+    </p>
+    <h1
+      class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
+    >
+      <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]">
+        Performance
+      </span>
+      & Cross-Tab Coordination
+    </h1>
+    <p class="max-w-[62ch] text-muted">
+      When your app grows beyond a single tab and a few kilobytes of data,
+      storage stops being "just save it" and becomes traffic control. Here's the
+      quick-hit tour before we dive into the full deep-dive.
+    </p>
+  </section>
+
+  <div
+    class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
+  >
+    <aside
+      class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
+    >
+      <h2 class="text-[1.1rem] font-bold">Browse Concepts in this Subject</h2>
+      <ul class="mt-2.5 space-y-[9px]">
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="serialization-overhead"
+            class="text-leaf underline"
+          >
+            Synchronous vs Asynchronous I/O & Serialization Overhead
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="cross-tab-coms"
+            class="text-leaf underline"
+          >
+            Cross-Tab Communication (storage event, BroadcastChannel)
+          </a>
+        </li>
+        <li>
+          <a
+            [routerLink]="[]"
+            fragment="web-locks-api"
+            class="text-leaf underline"
+          >
+            Web Locks API
+          </a>
+        </li>
+      </ul>
+    </aside>
+    <div class="flex flex-col gap-[26px]">
+      <article-component
+        id="serialization-overhead"
+        title="Performance & Cross-Tab Coordination"
+        exploreLink="serialization-overhead"
+        exploreLinkTitle="Synchronous vs Asynchronous I/O & Serialization Overhead"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-storage-quotas.md"
+      ></article-component>
+      <article-component
+        id="cross-tab-coms"
+        title="Performance & Cross-Tab Coordination"
+        exploreLink="cross-tab-coms"
+        exploreLinkTitle="Cross-Tab Communication"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-eviction-policies.md"
+      ></article-component>
+      <article-component
+        id="web-locks-api"
+        title="Performance & Cross-Tab Coordination"
+        exploreLink="web-locks-api"
+        exploreLinkTitle="Web Locks API"
+        src="content/browser-storage/quotas-eviction-partition/quotas-eviction-partition-storage-partitioning.md"
+      ></article-component>
+    </div>
+  </div>
+</main>

@@ -24,4 +24,11 @@ export const browserStorageRoutes: TopicRoute[] = [
         (m) => m.quotasEvictionPartitionRoutes,
       ),
   },
+  {
+    path: 'performance-cross-tab',
+    loadChildren: () =>
+      import('./performance-cross-tab/performance-cross-tab.routes').then(
+        (m) => m.performanceCrossTabRoutes,
+      ),
+  },
 ];
