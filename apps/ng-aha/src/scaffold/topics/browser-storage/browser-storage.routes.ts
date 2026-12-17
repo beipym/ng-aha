@@ -45,4 +45,9 @@ export const browserStorageRoutes: TopicRoute[] = [
         (m) => m.offlinePatternsRoutes,
       ),
   },
+  {
+    path: 'tooling',
+    loadChildren: () =>
+      import('./tooling/tooling.routes').then((m) => m.toolingRoutes),
+  },
 ];
