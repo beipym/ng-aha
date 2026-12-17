@@ -31,4 +31,11 @@ export const browserStorageRoutes: TopicRoute[] = [
         (m) => m.performanceCrossTabRoutes,
       ),
   },
+  {
+    path: 'security-privacy',
+    loadChildren: () =>
+      import('./security-privacy/security-privacy.routes').then(
+        (m) => m.securityPrivacyRoutes,
+      ),
+  },
 ];
