@@ -38,4 +38,11 @@ export const browserStorageRoutes: TopicRoute[] = [
         (m) => m.securityPrivacyRoutes,
       ),
   },
+  {
+    path: 'offline-patterns',
+    loadChildren: () =>
+      import('./offline-patterns/offline-patterns.routes').then(
+        (m) => m.offlinePatternsRoutes,
+      ),
+  },
 ];
