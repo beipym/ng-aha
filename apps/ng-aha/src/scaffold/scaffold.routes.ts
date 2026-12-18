@@ -10,15 +10,23 @@ export type TopicRoute = Route & {
   path: string;
   data?: TopicsRouteData;
 };
-
+//TODO: no need for custom data type
 export const scaffoldRoutes: TopicRoute[] = [
-  { path: '', component: IndexComponent },
+  { path: '', pathMatch: 'full', component: IndexComponent },
   {
     path: 'browser-storage',
     data: { title: ' Browser Storage ', summary: '' },
     loadChildren: () =>
       import('./topics/browser-storage/browser-storage.routes').then(
         (m) => m.browserStorageRoutes,
+      ),
+  },
+  {
+    path: 'web-frontend-security',
+    data: { title: ' Web & Frontend Security ', summary: '' },
+    loadChildren: () =>
+      import('./topics/web-frontend-security/web-frontend-security.routes').then(
+        (m) => m.webFrontendSecurityRoutes,
       ),
   },
 ];
