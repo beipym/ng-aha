@@ -1,29 +1,50 @@
-# Browser Storage: High-Level Overview
+Browser Storage
 
-## 1. Storage Primitives & APIs
+1. Storage Primitives & APIs
 
-Covers the core and advanced client-side mechanisms available in the browser for persisting data—ranging from simple key-value stores and HTTP-coupled cookies to structured, transactional databases, file systems, and full client-side SQL/analytical engines.
+   localStorage [Core]
+   sessionStorage [Core]
+   Cookies (HTTP vs JS-accessible) [Core]
+   IndexedDB Basics (object stores, indexes, transactions, idb / Dexie wrappers) [Core]
+   Cache Storage API [Core]
+   Origin Private File System (OPFS) [Advanced]
+   Client-Side Databases (SQLite WASM, PGlite, DuckDB-WASM) [Advanced]
 
-## 2. Scope, Lifecycle & Persistence
+2. Scope, Lifecycle & Persistence
 
-Defines where stored data is accessible and how long it survives, including origin and site boundaries, expiration rules, private browsing behavior, navigation cache interactions, and server-initiated data clearing.
+   Origin Scoping vs Site Scoping (SameSite) [Core]
+   Persistence & Expiration (session vs persistent, Max-Age/Expires) [Core]
+   Incognito / Private Mode Behavior [Core]
+   bfcache Interactions [Next]
+   Clear-Site-Data Header [Next]
 
-## 3. Quotas, Eviction & Partitioning
+3. Quotas, Eviction & Partitioning
 
-Addresses how browsers allocate and enforce storage limits, the conditions under which data is automatically evicted under storage pressure, and how third-party contexts are isolated to prevent cross-site tracking.
+   Storage Quotas & navigator.storage.estimate() [Core]
+   Eviction Policies (Best-Effort vs Persistent Storage via persist()) [Core]
+   Storage Partitioning (3rd-party context isolation) [Advanced]
 
-## 4. Performance & Cross-Tab Coordination
+4. Performance & Cross-Tab Coordination
 
-Focuses on the runtime cost of storage operations (blocking vs. non-blocking I/O and serialization) as well as mechanisms for synchronizing state and coordinating exclusive access across multiple open tabs or workers.
+   Synchronous vs Asynchronous I/O & Serialization Overhead [Next]
+   Cross-Tab Communication (storage event, BroadcastChannel) [Next]
+   Web Locks API (navigator.locks) [Advanced]
 
-## 5. Security & Privacy
+5. Security & Privacy
 
-Examines the security trade-offs of storing sensitive data such as authentication tokens on the client, defenses against injection and cross-site request attacks, architectural patterns that keep secrets off the browser, and hardware/non-extractable key storage.
+   Token Storage Trade-offs (Cookies vs localStorage vs In-Memory) [Core]
+   XSS & CSRF as They Relate to Storage [Core]
+   Backend-for-Frontend (BFF) Pattern [Core]
+   CryptoKey in IndexedDB [Advanced]
 
-## 6. Offline Patterns & Data Sync
+6. Offline Patterns & Data Sync
 
-Covers strategies for serving cached assets and data without network connectivity, queuing mutations for reliable background delivery, and resolving divergent state when multiple clients edit data offline.
+   Offline Caching Strategies (Cache-First, Network-First, Stale-While-Revalidate) [Next]
+   Background Sync & Outbox Pattern [Next]
+   Conflict Resolution & CRDTs [Advanced]
 
-## 7. Debugging, Tooling & Telemetry
+7. Debugging, Tooling & Telemetry
 
-Encompasses inspecting and simulating storage states in browser developer tools, handling runtime storage failures gracefully, and monitoring quota usage and storage errors in production.
+   Browser DevTools (Application tab, quota inspection, simulating eviction) [Next]
+   Storage Error Handling (QuotaExceededError, corruption recovery) [Next]
+   Production Telemetry (measuring quota usage & storage failures) [Next]

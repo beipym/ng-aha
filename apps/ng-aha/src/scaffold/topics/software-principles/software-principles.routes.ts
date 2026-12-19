@@ -19,7 +19,7 @@ const topics = [
   { slug: 'xss', title: 'Cross-Site Scripting (XSS)' },
 ].map(({ slug, title }) => ({ slug, title, topic: routeTopic }));
 
-export const webFrontendSecurityRoutes: Route[] = [
+export const softwarePrinciplesRoutes: Route[] = [
   {
     path: '',
     pathMatch: 'full',
@@ -34,41 +34,41 @@ export const webFrontendSecurityRoutes: Route[] = [
       role: 'subject' satisfies ContentPageRole,
     },
   },
-  {
-    path: 'xss',
-    loadChildren: () => import('./xss/xss.routes').then((m) => m.xssRoutes),
-  },
-  {
-    path: 'csp',
-    loadChildren: () => import('./csp/csp.routes').then((m) => m.cspRoutes),
-  },
-  {
-    path: 'csrf',
-    loadChildren: () => import('./csrf/csrf.routes').then((m) => m.csrfRoutes),
-  },
-  {
-    path: 'cross-origin',
-    loadChildren: () =>
-      import('./cross-origin/cross-origin.routes').then(
-        (m) => m.crossOriginRoutes,
-      ),
-  },
-  {
-    path: 'auth',
-    loadChildren: () => import('./auth/auth.routes').then((m) => m.authRoutes),
-  },
-  {
-    path: 'clickjacking',
-    loadChildren: () =>
-      import('./clickjacking/clickjacking.routes').then(
-        (m) => m.clickjackingRoutes,
-      ),
-  },
-  {
-    path: 'client-side-scripts',
-    loadChildren: () =>
-      import('./client-side-scripts/client-side-scripts.routes').then(
-        (m) => m.clientSideScriptsRoutes,
-      ),
-  },
+  // {
+  //   path: 'xss',
+  //   loadChildren: () => import('./xss/xss.routes').then((m) => m.xssRoutes),
+  // },
+  // {
+  //   path: 'csp',
+  //   loadChildren: () => import('./csp/csp.routes').then((m) => m.cspRoutes),
+  // },
+  // {
+  //   path: 'csrf',
+  //   loadChildren: () => import('./csrf/csrf.routes').then((m) => m.csrfRoutes),
+  // },
+  // {
+  //   path: 'cross-origin',
+  //   loadChildren: () =>
+  //     import('./cross-origin/cross-origin.routes').then(
+  //       (m) => m.crossOriginRoutes,
+  //     ),
+  // },
+  // {
+  //   path: 'auth',
+  //   loadChildren: () => import('./auth/auth.routes').then((m) => m.authRoutes),
+  // },
+  // {
+  //   path: 'clickjacking',
+  //   loadChildren: () =>
+  //     import('./clickjacking/clickjacking.routes').then(
+  //       (m) => m.clickjackingRoutes,
+  //     ),
+  // },
+  // {
+  //   path: 'client-side-scripts',
+  //   loadChildren: () =>
+  //     import('./client-side-scripts/client-side-scripts.routes').then(
+  //       (m) => m.clientSideScriptsRoutes,
+  //     ),
+  // },
 ];
