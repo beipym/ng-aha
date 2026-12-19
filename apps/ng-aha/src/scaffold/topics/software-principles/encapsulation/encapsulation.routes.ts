@@ -2,11 +2,12 @@ import { Route } from '@angular/router';
 import { SharedContentPageComponent } from '../../../shared-pages/shared-content-page/shared-content-page.component';
 import {
   Content,
+  ContentMeta,
   ContentPageRole,
 } from '../../../shared-pages/content-list-model';
 
 const routeTopic = 'Encapsulation';
-const fileBaseAddress = 'content/encapsulation';
+const fileBaseAddress = 'content/software-principles/encapsulation';
 
 const concepts = [
   {
@@ -33,6 +34,12 @@ export const encapsulationRoutes: Route[] = [
         topic: routeTopic,
       })) satisfies Content[],
       role: 'subject' satisfies ContentPageRole,
+      contentMeta: {
+        baseUrl: '',
+        subTitle: 'back to school',
+        title: 'Encapsulation Rules',
+        description: '',
+      } satisfies ContentMeta,
     },
   },
   ...concepts.map(({ slug, title }): Route => ({

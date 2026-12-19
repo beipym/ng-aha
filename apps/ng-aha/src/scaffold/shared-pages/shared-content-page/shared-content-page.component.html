@@ -1,48 +1,49 @@
-@if (role() === 'subject' ? subjects() : undefined; as items) {
+<!-- TODO:// subject and topic are being used in reverse -->
+@if (role() === 'subject') {
   <main class="mx-auto max-w-[1080px] px-[clamp(16px,4vw,40px)]">
     <section class="pt-7 pb-[30px]">
-      <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
-        <a class="text-leaf underline" href="/">index</a>
-        /
-        <a class="text-leaf underline" [routerLink]="'/browser-storage'"
-          >Browser Storage</a
+      @if (contentMeta(); as meta) {
+        <nav aria-label="Breadcrumb" class="mb-4 text-[.88rem]">
+          <a class="text-leaf underline" href="/">index</a>
+          /
+          <a class="text-leaf underline" [routerLink]="'/browser-storage'">{{
+            meta.title
+          }}</a>
+        </nav>
+        <p
+          class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
         >
-        / Storage Primitives
-      </nav>
-      <p
-        class="font-mono text-xs/[1.5] font-bold tracking-[.12em] uppercase text-leaf"
-      >
-        Client-Side Data
-      </p>
-      <h1
-        class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
-      >
-        <span class="shadow-[inset_0_-.28em_var(--color-lime-accent)]"
-          >Storage</span
+          {{ meta.subTitle }}
+        </p>
+        <h1
+          class="my-[.2em] text-[clamp(2.4rem,6vw,4.25rem)] leading-[1.04] font-bold tracking-[-.065em]"
         >
-        Primitives
-      </h1>
-      <p class="max-w-[62ch] text-muted">
-        Primitive building blocks of client side storage
-      </p>
+          {{ meta.title }}
+        </h1>
+        <p class="max-w-[62ch] text-muted">
+          {{ meta.description }}
+        </p>
+      }
     </section>
 
     <div
       class="grid grid-cols-1 gap-7 border-t border-line pt-[26px] pb-[42px] min-[701px]:grid-cols-[220px_minmax(0,1fr)]"
     >
-      <app-table-of-contents [subjects]="items"></app-table-of-contents>
+      @if (subjects(); as items) {
+        <app-table-of-contents [subjects]="items"></app-table-of-contents>
 
-      <div class="flex flex-col gap-[26px]">
-        @for (subject of items; track subject.slug) {
-          <generic-article-component
-            [id]="subject.slug"
-            [title]="subject.topic"
-            [exploreLink]="subject.slug"
-            [exploreLinkTitle]="subject.title"
-            [src]="subject.docAddress"
-          ></generic-article-component>
-        }
-      </div>
+        <div class="flex flex-col gap-[26px]">
+          @for (subject of items; track subject.slug) {
+            <generic-article-component
+              [id]="subject.slug"
+              [title]="subject.topic"
+              [exploreLink]="subject.slug"
+              [exploreLinkTitle]="subject.title"
+              [src]="subject.docAddress"
+            ></generic-article-component>
+          }
+        </div>
+      }
     </div>
   </main>
 }

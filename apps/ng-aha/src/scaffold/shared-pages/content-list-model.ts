@@ -10,3 +10,10 @@ export interface PageStuff {
 }
 
 export type ContentPageRole = 'topic' | 'subject' | 'concept';
+
+export interface ContentMeta {
+  baseUrl: string;
+  subTitle: string;
+  title: string;
+  description: string;
+}

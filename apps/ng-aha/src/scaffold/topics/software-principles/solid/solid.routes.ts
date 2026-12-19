@@ -2,6 +2,7 @@ import { Route } from '@angular/router';
 import { SharedContentPageComponent } from '../../../shared-pages/shared-content-page/shared-content-page.component';
 import {
   Content,
+  ContentMeta,
   ContentPageRole,
 } from '../../../shared-pages/content-list-model';
 
@@ -40,6 +41,12 @@ export const solidRoutes: Route[] = [
         topic: routeTopic,
       })) satisfies Content[],
       role: 'subject' satisfies ContentPageRole,
+      contentMeta: {
+        baseUrl: '',
+        subTitle: 'back to school',
+        title: 'Solid Principles',
+        description: '',
+      } satisfies ContentMeta,
     },
   },
   ...principles.map(({ slug, title }): Route => ({

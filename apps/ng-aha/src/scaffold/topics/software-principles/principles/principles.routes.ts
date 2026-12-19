@@ -2,11 +2,12 @@ import { Route } from '@angular/router';
 import { SharedContentPageComponent } from '../../../shared-pages/shared-content-page/shared-content-page.component';
 import {
   Content,
+  ContentMeta,
   ContentPageRole,
 } from '../../../shared-pages/content-list-model';
 
 const routeTopic = 'Principles';
-const fileBaseAddress = 'content/principles';
+const fileBaseAddress = 'content/software-principles/principles';
 
 const concepts = [
   {
@@ -30,6 +31,12 @@ export const principlesRoutes: Route[] = [
         topic: routeTopic,
       })) satisfies Content[],
       role: 'subject' satisfies ContentPageRole,
+      contentMeta: {
+        baseUrl: '',
+        subTitle: 'back to school',
+        title: 'Core Pragmatic Engineering Principles',
+        description: '',
+      } satisfies ContentMeta,
     },
   },
   ...concepts.map(({ slug, title }): Route => ({

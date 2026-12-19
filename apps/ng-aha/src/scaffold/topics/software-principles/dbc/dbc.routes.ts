@@ -2,11 +2,12 @@ import { Route } from '@angular/router';
 import { SharedContentPageComponent } from '../../../shared-pages/shared-content-page/shared-content-page.component';
 import {
   Content,
+  ContentMeta,
   ContentPageRole,
 } from '../../../shared-pages/content-list-model';
 
 const routeTopic = 'Design by Contract';
-const fileBaseAddress = 'content/dbc';
+const fileBaseAddress = 'content/software-principles/dbc';
 
 const concepts = [
   { slug: 'contract-enforcement', title: 'Contract Enforcement' },
@@ -32,6 +33,12 @@ export const dbcRoutes: Route[] = [
         title,
         topic: routeTopic,
       })) satisfies Content[],
+      contentMeta: {
+        baseUrl: '',
+        subTitle: 'back to school',
+        title: 'Design By Contract',
+        description: '',
+      } satisfies ContentMeta,
       role: 'subject' satisfies ContentPageRole,
     },
   },
