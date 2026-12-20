@@ -1,0 +1,18 @@
+<aside
+  class="self-start rounded-2xl border border-line bg-[#eaf0e6] p-[18px] min-[701px]:sticky min-[701px]:top-[18px]"
+>
+  <h2 class="text-[1.1rem] font-bold">Browse Concepts in this Subject</h2>
+  <ul class="mt-2.5 space-y-[9px]">
+    @for (subject of subjects(); track subject.slug) {
+      <li>
+        <a
+          [routerLink]="[]"
+          fragment="{{ subject.slug }}"
+          class="text-leaf underline"
+        >
+          {{ subject.title }}
+        </a>
+      </li>
+    }
+  </ul>
+</aside>
